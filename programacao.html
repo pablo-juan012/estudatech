@@ -1,1 +1,115 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Programação | EstudaTech</title><link rel="stylesheet" href="style.css"></head><body><header><a class="logo" href="index.html">Estuda<span>Tech</span></a><button class="menu-toggle" aria-expanded="false">☰</button><nav class="nav"><a href="index.html">Início</a><a href="programacao.html">Programação</a><a href="estudos.html">Estudos</a><a href="tecnologia.html">Tecnologia</a></nav></header><section class="page-hero"><small>TRILHA 01 • DO ZERO</small><h1>Transforme ideias em código.</h1><p>Aprenda os fundamentos para construir seu primeiro site.</p></section><main class="content"><h2>As três bases da web</h2><article><h3>HTML — estrutura</h3><p>Organiza títulos, textos, imagens e links. <code>&lt;h1&gt;Olá, mundo!&lt;/h1&gt;</code></p></article><article><h3>CSS — visual</h3><p>Define cores, fontes e layout. <code>h1 { color: blue; }</code></p></article><article><h3>JavaScript — interação</h3><p>Faz a página responder às ações. <code>alert("Oi");</code></p></article><h2>Pratique</h2><p>Digite seu nome e veja uma mensagem.</p><input id="name" placeholder="Seu nome"><button id="greet">Mostrar mensagem</button><p id="result" aria-live="polite"></p></main><footer><a class="logo" href="index.html">Estuda<span>Tech</span></a><p>Aprenda • Crie • Evolua</p><small>© 2026 EstudaTech</small></footer><script src="script.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Comece a aprender programação com HTML, CSS e JavaScript.">
+  <title>Programação | EstudaTech</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">
+      Estuda<span>Tech</span>
+      <small>TECNOLOGIA PARA ESTUDANTES</small>
+    </a>
+    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="index.html">Início</a>
+      <a class="active" href="programacao.html">Programação</a>
+      <a href="estudos.html">Estudos</a>
+      <a href="tecnologia.html">Tecnologia</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero page-program">
+      <span class="eyebrow">TRILHA 01 • DO ZERO</span>
+      <h1>Transforme ideias<br>em <span>código.</span></h1>
+      <p>Aprenda os fundamentos para construir seu primeiro site e entender como a programação funciona.</p>
+    </section>
+
+    <section class="section lesson-section">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">SUA PRIMEIRA TRILHA</span>
+          <h2>Conheça as<br>linguagens da web</h2>
+        </div>
+        <p>Cada linguagem tem uma função. Juntas, elas permitem criar páginas bonitas e interativas.</p>
+      </div>
+
+      <div class="lesson-grid">
+        <article class="lesson-card">
+          <div class="lesson-symbol html-symbol">5</div>
+          <span class="topic-label">A ESTRUTURA</span>
+          <h3>HTML</h3>
+          <p>Organiza o conteúdo: títulos, parágrafos, imagens, links e seções.</p>
+          <pre><code>&lt;h1&gt;Olá, mundo!&lt;/h1&gt;</code></pre>
+          <span class="level">Nível: iniciante</span>
+        </article>
+
+        <article class="lesson-card">
+          <div class="lesson-symbol css-symbol">✳</div>
+          <span class="topic-label">O VISUAL</span>
+          <h3>CSS</h3>
+          <p>Cuida das cores, fontes, espaçamento e adaptação para diferentes telas.</p>
+          <pre><code>h1 { color: blue; }</code></pre>
+          <span class="level">Nível: iniciante</span>
+        </article>
+
+        <article class="lesson-card">
+          <div class="lesson-symbol js-symbol">JS</div>
+          <span class="topic-label">A INTERAÇÃO</span>
+          <h3>JavaScript</h3>
+          <p>Adiciona comportamento: cliques, menus, cálculos e conteúdo dinâmico.</p>
+          <pre><code>alert("Olá!");</code></pre>
+          <span class="level">Nível: iniciante</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="practice">
+      <div>
+        <span class="eyebrow">HORA DE PRATICAR</span>
+        <h2>Seu primeiro<br>comando</h2>
+        <p>Digite seu nome e veja uma mensagem usando JavaScript.</p>
+
+        <div class="practice-form">
+          <label for="student-name">Seu nome</label>
+          <input id="student-name" type="text" placeholder="Ex.: Ana">
+          <button class="btn btn-primary" id="hello-button">Testar código →</button>
+          <p class="practice-result" id="hello-result" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <div class="practice-code">
+        <span>script.js</span>
+        <pre><code>const nome = "Estudante";
+
+function saudar(nome) {
+  return `Olá, ${nome}!`;
+}
+
+console.log(saudar(nome));</code></pre>
+      </div>
+    </section>
+
+    <section class="section next-step">
+      <span class="eyebrow">CONTINUE SUA JORNADA</span>
+      <h2>Aprender também é<br>ter bons hábitos.</h2>
+      <a class="btn btn-primary" href="estudos.html">Ver dicas de estudo →</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="logo footer-logo" href="index.html">Estuda<span>Tech</span></a>
+    <p>Feito para quem está começando a explorar a tecnologia.</p>
+    <div class="footer-bottom">
+      <span>© 2026 EstudaTech. Projeto educacional.</span>
+      <span>Aprenda • Crie • Evolua</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
